@@ -1,0 +1,26 @@
+# Ambiente virtual
+venv/
+env/
+.venv/
+
+# Banco de dados
+*.sqlite3
+*.db
+
+# Cache do Python
+__pycache__/
+*.pyc
+
+# Arquivos de IDE
+.vscode/
+.idea/
+*.swp
+
+# Variáveis de ambiente
+.env
+.env.local
+
+# Arquivos do Django
+media/
+staticfiles/
+*.log
